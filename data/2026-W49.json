@@ -1,0 +1,1254 @@
+{
+  "meta": {
+    "week": "2026-W49",
+    "generated_at": "2026-11-29T21:05:35+00:00",
+    "boards": {
+      "all": "ok",
+      "python": "ok",
+      "typescript": "ok",
+      "go": "ok"
+    },
+    "degradations": [],
+    "baseline_week": "2026-W48",
+    "baseline_skipped": []
+  },
+  "repos": [
+    {
+      "full_name": "backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars_this_week": 1487,
+      "boards": [
+        "all",
+        "typescript"
+      ],
+      "total_stars": 15679,
+      "topics": [
+        "agents",
+        "claude-code",
+        "code-review",
+        "codex",
+        "obsidian",
+        "opencode",
+        "pi-mono",
+        "plan-mode",
+        "skills"
+      ],
+      "created_at": "2025-12-28",
+      "streak": 4
+    },
+    {
+      "full_name": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_this_week": 2587,
+      "boards": [
+        "all",
+        "typescript"
+      ],
+      "total_stars": 14235,
+      "topics": [],
+      "created_at": "2026-01-16",
+      "streak": 3
+    },
+    {
+      "full_name": "GoogleChrome/modern-web-guidance-src",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "language": "TypeScript",
+      "stars_this_week": 1866,
+      "boards": [
+        "all",
+        "typescript"
+      ],
+      "total_stars": 11748,
+      "topics": [],
+      "created_at": "2026-01-27",
+      "streak": 4
+    },
+    {
+      "full_name": "n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "stars_this_week": 1695,
+      "boards": [
+        "all",
+        "typescript"
+      ],
+      "total_stars": 5209,
+      "topics": [
+        "agents",
+        "ai-agent",
+        "ai-assistant",
+        "anthropic",
+        "automation",
+        "browser-automation",
+        "computer-use",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "n8n",
+        "openai",
+        "personal-agent",
+        "personal-assistant",
+        "privacy",
+        "self-hosted",
+        "telegram-bot",
+        "typescript",
+        "whatsapp-bot"
+      ],
+      "created_at": "2026-09-25",
+      "streak": 1
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars_this_week": 2117,
+      "boards": [
+        "all",
+        "go"
+      ],
+      "total_stars": 57221,
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "created_at": "2026-05-18",
+      "streak": 3
+    },
+    {
+      "full_name": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars_this_week": 5043,
+      "boards": [
+        "all",
+        "python"
+      ],
+      "total_stars": 77388,
+      "topics": [
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "bot",
+        "command-line",
+        "data-science",
+        "dsh",
+        "dsh-plugin",
+        "golang",
+        "instagram",
+        "llms",
+        "nlp",
+        "osint",
+        "polymarket",
+        "python3",
+        "reddit",
+        "terminal",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ],
+      "created_at": "2026-01-23",
+      "streak": 3
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_this_week": 1105,
+      "boards": [
+        "all",
+        "typescript"
+      ],
+      "total_stars": 59817,
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "created_at": "2025-09-11",
+      "streak": 2
+    },
+    {
+      "full_name": "tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "stars_this_week": 1279,
+      "boards": [
+        "all",
+        "python"
+      ],
+      "total_stars": 9009,
+      "topics": [],
+      "created_at": "2025-10-19",
+      "streak": 3
+    },
+    {
+      "full_name": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars_this_week": 1105,
+      "boards": [
+        "all",
+        "typescript"
+      ],
+      "total_stars": 22155,
+      "topics": [
+        "ag-ui-protocol",
+        "agent-frontend",
+        "agent-ui",
+        "agentic-workflow",
+        "ai-agents"
+      ],
+      "created_at": "2025-05-07",
+      "streak": 2
+    },
+    {
+      "full_name": "meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars_this_week": 2042,
+      "boards": [
+        "all",
+        "typescript"
+      ],
+      "total_stars": 33851,
+      "topics": [],
+      "created_at": "2026-01-09",
+      "streak": 4
+    },
+    {
+      "full_name": "pookjw/HermesEnabler",
+      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "language": "Objective-C",
+      "stars_this_week": 277,
+      "boards": [
+        "all"
+      ],
+      "total_stars": 2635,
+      "topics": [],
+      "created_at": "2024-12-14",
+      "streak": 2
+    },
+    {
+      "full_name": "we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "stars_this_week": 1285,
+      "boards": [
+        "all"
+      ],
+      "total_stars": 18440,
+      "topics": [],
+      "created_at": "2025-07-23",
+      "streak": 3
+    },
+    {
+      "full_name": "obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "language": "Shell",
+      "stars_this_week": 1179,
+      "boards": [
+        "all"
+      ],
+      "total_stars": 54990,
+      "topics": [
+        "agents",
+        "agentskills",
+        "bases",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "defuddle",
+        "grok-bot",
+        "hermes",
+        "jsoncanvas",
+        "knap",
+        "markdown",
+        "md",
+        "obsidian",
+        "openclaw",
+        "opencode",
+        "skills"
+      ],
+      "created_at": "2026-01-02",
+      "streak": 1
+    },
+    {
+      "full_name": "dream-num/univer",
+      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+      "language": "TypeScript",
+      "stars_this_week": 1163,
+      "boards": [
+        "all",
+        "typescript"
+      ],
+      "total_stars": 32135,
+      "topics": [
+        "board",
+        "collaboration",
+        "doc",
+        "docx",
+        "excel",
+        "offce365",
+        "office",
+        "pdf",
+        "ppt",
+        "pptx",
+        "presentation",
+        "sdk",
+        "sheet",
+        "slides",
+        "spreadsheet",
+        "univer",
+        "word",
+        "wordprocessor",
+        "workspace",
+        "xlsx"
+      ],
+      "created_at": "2022-09-29",
+      "streak": 2
+    },
+    {
+      "full_name": "kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars_this_week": 3065,
+      "boards": [
+        "all",
+        "python"
+      ],
+      "total_stars": 12604,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "audio-processing",
+        "captions",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "ffmpeg",
+        "gemini-cli-extension",
+        "loudness-normalization",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "subtitles",
+        "transcoding",
+        "video",
+        "video-editing",
+        "whisper"
+      ],
+      "created_at": "2026-09-03",
+      "streak": 3
+    },
+    {
+      "full_name": "ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "stars_this_week": 1608,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 75341,
+      "topics": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant",
+        "quantitative-finance",
+        "quantitative-trading"
+      ],
+      "created_at": "2026-01-10",
+      "streak": 4
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "description": null,
+      "language": "Python",
+      "stars_this_week": 148,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 19676,
+      "topics": [],
+      "created_at": "2026-07-20",
+      "streak": 2
+    },
+    {
+      "full_name": "anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars_this_week": 3625,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 202283,
+      "topics": [
+        "agent-skills"
+      ],
+      "created_at": "2025-09-22",
+      "streak": 4
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars_this_week": 4565,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 72939,
+      "topics": [
+        "artificial-intelligence",
+        "large-language-model"
+      ],
+      "created_at": "2024-07-27",
+      "streak": 2
+    },
+    {
+      "full_name": "FujiwaraChoki/supoclip",
+      "description": "An open-source OpusClip alternative",
+      "language": "Python",
+      "stars_this_week": 343,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 4320,
+      "topics": [],
+      "created_at": "2025-07-28",
+      "streak": 2
+    },
+    {
+      "full_name": "davila7/claude-code-templates",
+      "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+      "language": "Python",
+      "stars_this_week": 212,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 34278,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "anthropic-claude",
+        "claude",
+        "claude-code",
+        "claude-code-plugins",
+        "cli",
+        "mcp",
+        "registry"
+      ],
+      "created_at": "2025-07-04",
+      "streak": 4
+    },
+    {
+      "full_name": "microsoft/PyRIT",
+      "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
+      "language": "Python",
+      "stars_this_week": 162,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 5189,
+      "topics": [
+        "ai-attacks",
+        "ai-evals",
+        "ai-evaluation",
+        "ai-evaluation-tools",
+        "ai-red-team",
+        "ai-red-team-tool",
+        "ai-red-teaming",
+        "ai-safety",
+        "ai-safety-research",
+        "ai-security",
+        "ai-security-testing",
+        "ai-security-tool",
+        "ai-security-toolkit",
+        "generative-ai",
+        "red-team",
+        "red-team-tools",
+        "red-teaming-tools",
+        "responsible-ai",
+        "safety-testing",
+        "security"
+      ],
+      "created_at": "2023-12-12",
+      "streak": 2
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
+      "language": "Python",
+      "stars_this_week": 293,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 41431,
+      "topics": [
+        "cli",
+        "cybersecurity",
+        "identification",
+        "information-gathering",
+        "infosec",
+        "investigation",
+        "open-source",
+        "osint",
+        "osint-framework",
+        "osint-python",
+        "pentesting",
+        "python",
+        "python3",
+        "reconnaissance",
+        "redteam",
+        "scraping",
+        "sherlock",
+        "social-network",
+        "socmint",
+        "username"
+      ],
+      "created_at": "2020-06-27",
+      "streak": 3
+    },
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars_this_week": 11632,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 28420,
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "created_at": "2026-05-05",
+      "streak": 3
+    },
+    {
+      "full_name": "ComposioHQ/awesome-claude-skills",
+      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "language": "Python",
+      "stars_this_week": 567,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 80601,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "automation",
+        "claude",
+        "claude-code",
+        "codex",
+        "composio",
+        "cursor",
+        "developer-tools",
+        "gemini-cli",
+        "mcp",
+        "openai-codex",
+        "rube",
+        "saas",
+        "skill",
+        "workflow-automation"
+      ],
+      "created_at": "2025-10-17",
+      "streak": 2
+    },
+    {
+      "full_name": "PostHog/posthog",
+      "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+      "language": "Python",
+      "stars_this_week": 242,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 41238,
+      "topics": [
+        "ab-testing",
+        "ai-analytics",
+        "analytics",
+        "cdp",
+        "data-warehouse",
+        "experiments",
+        "feature-flags",
+        "javascript",
+        "product-analytics",
+        "python",
+        "react",
+        "session-replay",
+        "surveys",
+        "typescript",
+        "web-analytics"
+      ],
+      "created_at": "2020-01-23",
+      "streak": 2
+    },
+    {
+      "full_name": "zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars_this_week": 5360,
+      "boards": [
+        "python"
+      ],
+      "total_stars": 18588,
+      "topics": [
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "opusclip-alternative",
+        "podcast",
+        "subtitles",
+        "tiktok",
+        "video-clipping",
+        "video-editing-software",
+        "whisper",
+        "xiaohongshu",
+        "youtube-shorts"
+      ],
+      "created_at": "2025-07-08",
+      "streak": 2
+    },
+    {
+      "full_name": "a2ui-project/a2ui",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "language": "TypeScript",
+      "stars_this_week": 1265,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 19038,
+      "topics": [
+        "a2a",
+        "a2ui",
+        "agent",
+        "angular",
+        "flutter",
+        "generative-ui",
+        "jetpack-compose",
+        "lit",
+        "llm",
+        "mcp",
+        "react",
+        "swiftui"
+      ],
+      "created_at": "2025-09-24",
+      "streak": 3
+    },
+    {
+      "full_name": "QwenLM/qwen-code",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "language": "TypeScript",
+      "stars_this_week": 188,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 31036,
+      "topics": [
+        "agentic",
+        "ai",
+        "ai-agent",
+        "ai-coding",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "qwen",
+        "terminal",
+        "typescript"
+      ],
+      "created_at": "2025-06-26",
+      "streak": 3
+    },
+    {
+      "full_name": "ardia-browser/ardia",
+      "description": "A free Chromium browser for the Mac: Arc's sidebar, Dia's polish. Chat on Discord: discord.gg/TdhuXrbcA6",
+      "language": "TypeScript",
+      "stars_this_week": 577,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 3353,
+      "topics": [],
+      "created_at": "2026-06-19",
+      "streak": 1
+    },
+    {
+      "full_name": "openai/codex-security",
+      "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
+      "language": "TypeScript",
+      "stars_this_week": 226,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 14479,
+      "topics": [
+        "ai-security",
+        "application-security",
+        "cli",
+        "code-scanning",
+        "codex",
+        "codex-security",
+        "cybersecurity",
+        "devsecops",
+        "nodejs",
+        "npm",
+        "openai",
+        "sdk",
+        "security",
+        "typescript",
+        "vulnerability-scanning"
+      ],
+      "created_at": "2026-07-13",
+      "streak": 4
+    },
+    {
+      "full_name": "hieunc229/mailflare",
+      "description": "Email for professionals and teams",
+      "language": "TypeScript",
+      "stars_this_week": 462,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 8016,
+      "topics": [
+        "cloudflare",
+        "cloudflare-workers",
+        "email"
+      ],
+      "created_at": "2026-05-26",
+      "streak": 2
+    },
+    {
+      "full_name": "milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "stars_this_week": 2406,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 29053,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "docker",
+        "electron",
+        "grok",
+        "grok-bot",
+        "grok-bot-alternative",
+        "self-hosted",
+        "typescript"
+      ],
+      "created_at": "2026-08-11",
+      "streak": 4
+    },
+    {
+      "full_name": "Viren070/AIOStreams",
+      "description": "AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it in Stremio or in its own apps for every screen.",
+      "language": "TypeScript",
+      "stars_this_week": 70,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 3371,
+      "topics": [
+        "debrid",
+        "jellyfin",
+        "self-hosted",
+        "streaming",
+        "stremio",
+        "stremio-addons",
+        "usenet"
+      ],
+      "created_at": "2024-12-22",
+      "streak": 2
+    },
+    {
+      "full_name": "lobehub/lobehub",
+      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "language": "TypeScript",
+      "stars_this_week": 342,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 86261,
+      "topics": [
+        "agent",
+        "agent-collaboration",
+        "agent-harness",
+        "loop-engineering",
+        "mcp",
+        "personal-assistant",
+        "proactive-agent",
+        "skills",
+        "super-agent",
+        "task-management"
+      ],
+      "created_at": "2023-05-21",
+      "streak": 4
+    },
+    {
+      "full_name": "CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars_this_week": 790,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 13998,
+      "topics": [
+        "ag-ui",
+        "agent-governance",
+        "ai-agents",
+        "browser-automation",
+        "copilotkit",
+        "generative-ui",
+        "mcp"
+      ],
+      "created_at": "2026-08-17",
+      "streak": 4
+    },
+    {
+      "full_name": "google-labs-code/design.md",
+      "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+      "language": "TypeScript",
+      "stars_this_week": 207,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 29209,
+      "topics": [],
+      "created_at": "2026-04-10",
+      "streak": 2
+    },
+    {
+      "full_name": "tobi/qmd",
+      "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
+      "language": "TypeScript",
+      "stars_this_week": 380,
+      "boards": [
+        "typescript"
+      ],
+      "total_stars": 31727,
+      "topics": [],
+      "created_at": "2025-12-08",
+      "streak": 2
+    },
+    {
+      "full_name": "getarcaneapp/arcane",
+      "description": "Modern Docker Management, Designed for Everyone",
+      "language": "Go",
+      "stars_this_week": 442,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 10711,
+      "topics": [
+        "compose",
+        "container-management",
+        "containers",
+        "docker",
+        "docker-compose",
+        "docker-management",
+        "go",
+        "self-hosted",
+        "sveltekit",
+        "typescript",
+        "web-ui"
+      ],
+      "created_at": "2025-04-19",
+      "streak": 2
+    },
+    {
+      "full_name": "agent-substrate/substrate",
+      "description": "Agent Substrate: the core system",
+      "language": "Go",
+      "stars_this_week": 497,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 8591,
+      "topics": [
+        "agents",
+        "cncf",
+        "sandboxing"
+      ],
+      "created_at": "2026-05-13",
+      "streak": 4
+    },
+    {
+      "full_name": "runkids/skillshare",
+      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+      "language": "Go",
+      "stars_this_week": 150,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 3460,
+      "topics": [
+        "agent-plugins",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "cross-machine-sync",
+        "desktop-app",
+        "herdr-layout",
+        "herdr-mod",
+        "hooks",
+        "mcp",
+        "openclaw",
+        "opencode",
+        "pi",
+        "pi-package",
+        "skills",
+        "skills-audit",
+        "skills-manager",
+        "skillshare",
+        "team-collaboration"
+      ],
+      "created_at": "2026-01-14",
+      "streak": 3
+    },
+    {
+      "full_name": "Tencent/LoopForge",
+      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "language": "Go",
+      "stars_this_week": 865,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 6175,
+      "topics": [
+        "agent-orchestration",
+        "agentic-workflow",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "code-review",
+        "codebuddy",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "developer-tools",
+        "human-on-the-loop",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "sdlc",
+        "self-hosted",
+        "sop",
+        "workflow-automation",
+        "workflow-engine"
+      ],
+      "created_at": "2026-07-28",
+      "streak": 2
+    },
+    {
+      "full_name": "opensandbox-group/OpenSandbox",
+      "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+      "language": "Go",
+      "stars_this_week": 250,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 18010,
+      "topics": [
+        "aaif",
+        "ai",
+        "ai-agent",
+        "ai-infra",
+        "kubernetes",
+        "sandbox"
+      ],
+      "created_at": "2025-12-17",
+      "streak": 4
+    },
+    {
+      "full_name": "JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "stars_this_week": 1712,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 123691,
+      "topics": [
+        "ai",
+        "anthropic",
+        "caveman",
+        "claude",
+        "claude-code",
+        "llm",
+        "meme",
+        "prompt-engineering",
+        "skill",
+        "tokens"
+      ],
+      "created_at": "2026-04-04",
+      "streak": 4
+    },
+    {
+      "full_name": "kagent-dev/kagent",
+      "description": "Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord",
+      "language": "Go",
+      "stars_this_week": 94,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 4578,
+      "topics": [
+        "agents",
+        "ai",
+        "cncf",
+        "devops",
+        "mcp"
+      ],
+      "created_at": "2025-01-21",
+      "streak": 3
+    },
+    {
+      "full_name": "gogs/gogs",
+      "description": "The painless way to host your own Git service",
+      "language": "Go",
+      "stars_this_week": 56,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 48015,
+      "topics": [
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "docker",
+        "git",
+        "go",
+        "gogs",
+        "kubernetes",
+        "mysql",
+        "postgresql",
+        "self-hosted",
+        "source-code-management",
+        "sqlite3",
+        "version-control"
+      ],
+      "created_at": "2014-02-12",
+      "streak": 2
+    },
+    {
+      "full_name": "cli/cli",
+      "description": "GitHub’s official command line tool",
+      "language": "Go",
+      "stars_this_week": 200,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 47335,
+      "topics": [
+        "cli",
+        "git",
+        "github-api-v4",
+        "golang"
+      ],
+      "created_at": "2019-10-03",
+      "streak": 4
+    },
+    {
+      "full_name": "Billionmail/BillionMail",
+      "description": "BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr",
+      "language": "Go",
+      "stars_this_week": 55,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 16506,
+      "topics": [
+        "dovecot",
+        "email",
+        "email-marketing",
+        "mail",
+        "mailserver",
+        "newsletter",
+        "newsletters",
+        "postfix",
+        "rspamd",
+        "server",
+        "smtp"
+      ],
+      "created_at": "2025-02-14",
+      "streak": 2
+    },
+    {
+      "full_name": "kubescape/kubescape",
+      "description": "Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.",
+      "language": "Go",
+      "stars_this_week": 36,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 12006,
+      "topics": [
+        "best-practice",
+        "devops",
+        "kubernetes",
+        "mitre-attack",
+        "nsa",
+        "security",
+        "vulnerability-detection"
+      ],
+      "created_at": "2021-08-12",
+      "streak": 2
+    },
+    {
+      "full_name": "docker/compose",
+      "description": "Define and run multi-container applications with Docker",
+      "language": "Go",
+      "stars_this_week": 478,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 39081,
+      "topics": [
+        "docker",
+        "docker-compose",
+        "go",
+        "golang",
+        "orchestration"
+      ],
+      "created_at": "2013-12-09",
+      "streak": 2
+    },
+    {
+      "full_name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars_this_week": 259,
+      "boards": [
+        "go"
+      ],
+      "total_stars": 39884,
+      "topics": [
+        "containers",
+        "devsecops",
+        "docker",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "iac",
+        "infrastructure-as-code",
+        "kubernetes",
+        "misconfiguration",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-detection",
+        "vulnerability-scanners"
+      ],
+      "created_at": "2019-04-11",
+      "streak": 4
+    }
+  ],
+  "diff": {
+    "new": [
+      "n8n-io/nod",
+      "obsidianmd/obsidian-skills",
+      "ardia-browser/ardia"
+    ],
+    "continuing": [
+      "backnotprop/plannotator",
+      "google-labs-code/stitch-skills",
+      "GoogleChrome/modern-web-guidance-src",
+      "alibaba/open-code-review",
+      "mvanhorn/last30days-skill",
+      "ChromeDevTools/chrome-devtools-mcp",
+      "tradermonty/claude-trading-skills",
+      "ag-ui-protocol/ag-ui",
+      "meta/astryx",
+      "pookjw/HermesEnabler",
+      "we-promise/sure",
+      "dream-num/univer",
+      "kajisho5/ffmpeg-skill",
+      "ZhuLinsen/daily_stock_analysis",
+      "andrewyng/openworker",
+      "anthropics/skills",
+      "jingyaogong/minimind",
+      "FujiwaraChoki/supoclip",
+      "davila7/claude-code-templates",
+      "microsoft/PyRIT",
+      "soxoj/maigret",
+      "elementalsouls/Claude-BugHunter",
+      "ComposioHQ/awesome-claude-skills",
+      "PostHog/posthog",
+      "zhouxiaoka/autoclip",
+      "a2ui-project/a2ui",
+      "QwenLM/qwen-code",
+      "openai/codex-security",
+      "hieunc229/mailflare",
+      "milind-soni/OpenMausBot",
+      "Viren070/AIOStreams",
+      "lobehub/lobehub",
+      "CopilotKit/OpenBot",
+      "google-labs-code/design.md",
+      "tobi/qmd",
+      "getarcaneapp/arcane",
+      "agent-substrate/substrate",
+      "runkids/skillshare",
+      "Tencent/LoopForge",
+      "opensandbox-group/OpenSandbox",
+      "JuliusBrussee/caveman",
+      "kagent-dev/kagent",
+      "gogs/gogs",
+      "cli/cli",
+      "Billionmail/BillionMail",
+      "kubescape/kubescape",
+      "docker/compose",
+      "aquasecurity/trivy"
+    ],
+    "dropped": []
+  }
+}
